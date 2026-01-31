@@ -1,4 +1,4 @@
-import logo from "./logo.svg";
+import logo from "./organic_vegitable_image.png";
 import search_icon from "./search_icon.svg";
 import remove_icon from "./remove_icon.svg";
 import arrow_right_icon_colored from "./arrow_right_icon_colored.svg";
@@ -797,7 +797,6 @@ export const dummyAddress = [
     phone: "1234567890",
   },
 ];
-
 export const dummyOrders = [
   {
     _id: "67e2589a8f87e63366786400",
